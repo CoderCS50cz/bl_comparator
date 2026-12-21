@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-14T11:19:25.851985+00:00",
+  "last_updated": "2026-12-21T02:57:07.258510+00:00",
   "currency": "CZK",
   "banks": [
     {
@@ -529,7 +529,7 @@
       "min_duration_months": 12,
       "max_duration_months": 96,
       "interest_rate_from": 5.19,
-      "rpsn_from": 5.32,
+      "rpsn_from": 5.31,
       "processing_fee": 0.0,
       "monthly_fee": 0.0,
       "web_url": "https://www.kb.cz/cs/obcane/pujcky/osobni-pujcka",
@@ -538,7 +538,7 @@
           "amount": 20000.0,
           "months": 12,
           "interest_rate": 13.0,
-          "rpsn": 13.84
+          "rpsn": 13.82
         },
         {
           "amount": 20000.0,
@@ -550,13 +550,13 @@
           "amount": 20000.0,
           "months": 96,
           "interest_rate": 13.0,
-          "rpsn": 13.81
+          "rpsn": 13.8
         },
         {
           "amount": 50000.0,
           "months": 12,
           "interest_rate": 10.59,
-          "rpsn": 11.14
+          "rpsn": 11.13
         },
         {
           "amount": 50000.0,
@@ -574,13 +574,13 @@
           "amount": 100000.0,
           "months": 12,
           "interest_rate": 8.59,
-          "rpsn": 8.96
+          "rpsn": 8.95
         },
         {
           "amount": 100000.0,
           "months": 60,
           "interest_rate": 8.59,
-          "rpsn": 8.94
+          "rpsn": 8.93
         },
         {
           "amount": 100000.0,
@@ -592,7 +592,7 @@
           "amount": 250000.0,
           "months": 12,
           "interest_rate": 7.49,
-          "rpsn": 7.77
+          "rpsn": 7.76
         },
         {
           "amount": 250000.0,
@@ -610,13 +610,13 @@
           "amount": 400000.0,
           "months": 12,
           "interest_rate": 5.79,
-          "rpsn": 5.96
+          "rpsn": 5.95
         },
         {
           "amount": 400000.0,
           "months": 60,
           "interest_rate": 5.79,
-          "rpsn": 5.95
+          "rpsn": 5.94
         },
         {
           "amount": 400000.0,
@@ -628,37 +628,37 @@
           "amount": 1000000.0,
           "months": 12,
           "interest_rate": 5.19,
-          "rpsn": 5.33
+          "rpsn": 5.32
         },
         {
           "amount": 1000000.0,
           "months": 60,
           "interest_rate": 5.19,
-          "rpsn": 5.32
+          "rpsn": 5.31
         },
         {
           "amount": 1000000.0,
           "months": 96,
           "interest_rate": 5.19,
-          "rpsn": 5.32
+          "rpsn": 5.31
         },
         {
           "amount": 2500000.0,
           "months": 12,
           "interest_rate": 5.19,
-          "rpsn": 5.33
+          "rpsn": 5.32
         },
         {
           "amount": 2500000.0,
           "months": 60,
           "interest_rate": 5.19,
-          "rpsn": 5.32
+          "rpsn": 5.31
         },
         {
           "amount": 2500000.0,
           "months": 96,
           "interest_rate": 5.19,
-          "rpsn": 5.32
+          "rpsn": 5.31
         }
       ]
     }
