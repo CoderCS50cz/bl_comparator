@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-21T02:57:07.258510+00:00",
+  "last_updated": "2026-12-28T03:42:28.355368+00:00",
   "currency": "CZK",
   "banks": [
     {
@@ -424,11 +424,102 @@
       "min_duration_months": 3,
       "max_duration_months": 120,
       "interest_rate_from": 4.9,
-      "rpsn_from": 5.0,
+      "rpsn_from": 5.02,
       "processing_fee": 0.0,
       "monthly_fee": 0.0,
       "web_url": "https://www.rb.cz/osobni/pujcky/minutova-pujcka",
-      "rate_card": []
+      "rate_card": [
+        {
+          "amount": 20000.0,
+          "months": 24,
+          "interest_rate": 11.9,
+          "rpsn": 12.58
+        },
+        {
+          "amount": 20000.0,
+          "months": 72,
+          "interest_rate": 11.9,
+          "rpsn": 12.58
+        },
+        {
+          "amount": 20000.0,
+          "months": 120,
+          "interest_rate": 11.9,
+          "rpsn": 12.58
+        },
+        {
+          "amount": 50000.0,
+          "months": 24,
+          "interest_rate": 8.9,
+          "rpsn": 9.28
+        },
+        {
+          "amount": 50000.0,
+          "months": 72,
+          "interest_rate": 8.9,
+          "rpsn": 9.28
+        },
+        {
+          "amount": 50000.0,
+          "months": 120,
+          "interest_rate": 8.9,
+          "rpsn": 9.28
+        },
+        {
+          "amount": 100000.0,
+          "months": 24,
+          "interest_rate": 6.9,
+          "rpsn": 7.13
+        },
+        {
+          "amount": 100000.0,
+          "months": 72,
+          "interest_rate": 6.9,
+          "rpsn": 7.13
+        },
+        {
+          "amount": 100000.0,
+          "months": 120,
+          "interest_rate": 6.9,
+          "rpsn": 7.13
+        },
+        {
+          "amount": 200000.0,
+          "months": 24,
+          "interest_rate": 4.9,
+          "rpsn": 5.02
+        },
+        {
+          "amount": 200000.0,
+          "months": 72,
+          "interest_rate": 4.9,
+          "rpsn": 5.02
+        },
+        {
+          "amount": 200000.0,
+          "months": 120,
+          "interest_rate": 4.9,
+          "rpsn": 5.02
+        },
+        {
+          "amount": 2000000.0,
+          "months": 24,
+          "interest_rate": 4.9,
+          "rpsn": 5.02
+        },
+        {
+          "amount": 2000000.0,
+          "months": 72,
+          "interest_rate": 4.9,
+          "rpsn": 5.02
+        },
+        {
+          "amount": 2000000.0,
+          "months": 120,
+          "interest_rate": 4.9,
+          "rpsn": 5.02
+        }
+      ]
     },
     {
       "id": "csob",
@@ -538,7 +629,7 @@
           "amount": 20000.0,
           "months": 12,
           "interest_rate": 13.0,
-          "rpsn": 13.82
+          "rpsn": 13.81
         },
         {
           "amount": 20000.0,
@@ -574,7 +665,7 @@
           "amount": 100000.0,
           "months": 12,
           "interest_rate": 8.59,
-          "rpsn": 8.95
+          "rpsn": 8.94
         },
         {
           "amount": 100000.0,
@@ -586,7 +677,7 @@
           "amount": 100000.0,
           "months": 96,
           "interest_rate": 8.59,
-          "rpsn": 8.94
+          "rpsn": 8.93
         },
         {
           "amount": 250000.0,
